@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario de registro - Mi web</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-wrapper">
+        <h1>Formulario de Registro</h1>
+        <form id="registroForm" method="get" action="">
+          <!-- Nombre -->
+          <div class="form-group">
+            <label for="nombre">Nombre <span class="required">*</span></label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              maxlength="50"
+              required
+              placeholder="Ingresa tu nombre"
+            />
+          </div>
+
+          <!-- Apellidos -->
+          <div class="form-group">
+            <label for="apellidos"
+              >Apellidos <span class="required">*</span></label
+            >
+            <input
+              type="text"
+              id="apellidos"
+              name="apellidos"
+              maxlength="50"
+              required
+              placeholder="Ingresa tus apellidos"
+            />
+          </div>
+
+          <!-- Sexo -->
+          <div class="form-group">
+            <label>Sexo <span class="required">*</span></label>
+            <div class="radio-group">
+              <label class="radio-label">
+                <input type="radio" name="sexo" value="hombre" required />
+                <span>Hombre</span>
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="sexo" value="mujer" required />
+                <span>Mujer</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Correo Electrónico -->
+          <div class="form-group">
+            <label for="email"
+              >Correo Electrónico <span class="required">*</span></label
+            >
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="ejemplo@correo.com"
+            />
+          </div>
+
+          <!-- Checkbox Novedades -->
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" name="novedades" id="novedades" checked />
+              <span>Deseo recibir información sobre novedades y ofertas</span>
+            </label>
+          </div>
+
+          <!-- Checkbox Condiciones -->
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input
+                type="checkbox"
+                name="condiciones"
+                id="condiciones"
+                required
+              />
+              <span
+                >Declaro haber leído y aceptar las condiciones generales del
+                programa y la normativa de protección de datos
+                <span class="required">*</span></span
+              >
+            </label>
+          </div>
+
+          <!-- Botón de Envío -->
+          <div class="form-group">
+            <button type="submit" class="submit-btn">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
